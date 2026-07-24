@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>자리 배치 프로그램</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <div class="layout">
+        <section class="content">
+          <div class="panel__header">
+            <div>
+              <p class="eyebrow">Classroom Seat Shuffle</p>
+              <h1>자리 배치 프로그램</h1>
+              <p class="description">사용하지 않는 자리를 클릭한 뒤, 원하는 자리끼리 드래그해서 바꿀 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="legend">
+            <span><i class="legend__dot legend__dot--active"></i> 사용 중 좌석</span>
+            <span><i class="legend__dot legend__dot--disabled"></i> 사용 안 함</span>
+          </div>
+
+          <section class="classroom">
+            <div class="classroom__labels">
+              <div class="room-label room-label--entrance">입구</div>
+              <div class="room-label room-label--teacher">강사석</div>
+            </div>
+            <div id="seatGrid" class="seat-grid" aria-label="자리 배치"></div>
+          </section>
+        </section>
+
+        <aside class="sidebar" aria-label="좌석 현황">
+          <button id="shuffleButton" class="shuffle-button" type="button">자리 다시 섞기</button>
+
+          <section class="stats" aria-label="현재 자리 현황">
+            <article class="stat-card">
+              <p class="stat-card__label">현재 좌석</p>
+              <strong id="currentSeatCount" class="stat-card__value">30</strong>
+            </article>
+            <article class="stat-card">
+              <p class="stat-card__label">사용하는 좌석 수</p>
+              <strong id="activeSeatCount" class="stat-card__value">30</strong>
+            </article>
+            <article class="stat-card">
+              <p class="stat-card__label">전체 학생 수</p>
+              <strong id="studentCount" class="stat-card__value">20</strong>
+            </article>
+          </section>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
